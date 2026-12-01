@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:59:40.480770+05:30",
+  "generated_at": "2026-12-01T14:30:36.457945+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-11-29T06:59:40.480770+05:30",
+  "cutoff_time": "2026-11-30T14:30:36.457945+05:30",
   "episodes": [
+    {
+      "id": "7cf4485991476d33",
+      "title": "Why Women's Heart Attacks Look Different | Dr Aparna Jaswal | Doctor vs Internet",
+      "channel": "Health Wealth",
+      "url": "https://www.spreaker.com/episode/why-women-s-heart-attacks-look-different-dr-aparna-jaswal-doctor-vs-internet--76724124",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76724124/01_dec_26_health_wealth_1_dec_128.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/06537e4232bc4ee36f3fc1f2c06493bf.jpg",
+      "duration": 3426,
+      "duration_text": "57:06",
+      "published": "20261201",
+      "published_at": "2026-12-01T13:51:04+05:30",
+      "published_ts": 1796113264,
+      "latest_rank": 1,
+      "category": "health",
+      "category_label": "Health",
+      "query": "Health Wealth",
+      "score": 33.5,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "health_wealth",
+      "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
+      "categories": [
+        "health"
+      ],
+      "category_labels": [
+        "Health"
+      ],
+      "queries": [
+        "Health Wealth"
+      ]
+    },
     {
       "id": "a09cc199cf1a4889",
       "title": "The Story You Believe Could Be Hiding a Business That Does Not Work | Paisa Vaisa",
@@ -27,12 +59,13 @@
       "latest_rank": 1,
       "category": "finance",
       "category_label": "Finance",
-      "query": "Paisa Vaisa",
-      "score": 33.25,
+      "query": "Latest in category",
+      "score": 32.75,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "paisa_vaisa",
       "feed_url": "https://www.omnycontent.com/d/playlist/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/e2ba1850-2b92-4a77-b08f-af4e0097d46c/podcast.rss",
+      "backfill": true,
       "categories": [
         "finance"
       ],
@@ -40,7 +73,7 @@
         "Finance"
       ],
       "queries": [
-        "Paisa Vaisa"
+        "Latest in category"
       ]
     },
     {
@@ -122,11 +155,11 @@
       "published": "20261124",
       "published_at": "2026-11-24T05:50:00+05:30",
       "published_ts": 1795479600,
-      "latest_rank": 2,
+      "latest_rank": 3,
       "category": "markets",
       "category_label": "Markets",
       "query": "Latest in category",
-      "score": 32.35,
+      "score": 31.55,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "morning_brief_et",
@@ -137,39 +170,6 @@
       ],
       "category_labels": [
         "Markets"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "91e118d8b3607e2e",
-      "title": "Weight Loss Injections on Trial: Doctor vs Public Health Activist | Health Court | EP 1",
-      "channel": "Health Wealth",
-      "url": "https://www.spreaker.com/episode/weight-loss-injections-on-trial-doctor-vs-public-health-activist-health-court-ep-1--76536636",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76536636/23_nov_26_hw_23_nov_128.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/5fcfdf7fa7633bc49557d414eba2e62f.jpg",
-      "duration": 4459,
-      "duration_text": "1:14:19",
-      "published": "20261123",
-      "published_at": "2026-11-23T17:22:58+05:30",
-      "published_ts": 1795434778,
-      "latest_rank": 1,
-      "category": "health",
-      "category_label": "Health",
-      "query": "Latest in category",
-      "score": 33.0,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "health_wealth",
-      "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
-      "backfill": true,
-      "categories": [
-        "health"
-      ],
-      "category_labels": [
-        "Health"
       ],
       "queries": [
         "Latest in category"
