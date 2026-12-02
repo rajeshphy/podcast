@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:30:36.457945+05:30",
+  "generated_at": "2026-12-02T21:11:53.339514+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-11-30T14:30:36.457945+05:30",
+  "cutoff_time": "2026-12-01T21:11:53.339514+05:30",
   "episodes": [
+    {
+      "id": "f756e7d293ee905c",
+      "title": "Corporate Profits Are At An 18-Year High. Why Aren't Wages Growing?",
+      "channel": "India Economy",
+      "url": "https://podcasters.spotify.com/pod/show/the-core4/episodes/Corporate-Profits-Are-At-An-18-Year-High--Why-Arent-Wages-Growing-e3td7p1",
+      "audio_url": "https://anchor.fm/s/fb4a3980/podcast/play/130505953/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F3e4c7bac-2f03-d8cb-adb6-0b5dd9d8da4c.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/42059456/42059456-1796201752803-e0b7c293cced38.jpg",
+      "duration": 2278,
+      "duration_text": "37:58",
+      "published": "20261202",
+      "published_at": "2026-12-02T17:00:00+05:30",
+      "published_ts": 1796211000,
+      "latest_rank": 1,
+      "category": "markets",
+      "category_label": "Markets",
+      "query": "India Economy",
+      "score": 31.65,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "core_india_economy",
+      "feed_url": "https://anchor.fm/s/fb4a3980/podcast/rss",
+      "categories": [
+        "markets"
+      ],
+      "category_labels": [
+        "Markets"
+      ],
+      "queries": [
+        "India Economy"
+      ]
+    },
     {
       "id": "7cf4485991476d33",
       "title": "Why Women's Heart Attacks Look Different | Dr Aparna Jaswal | Doctor vs Internet",
@@ -27,12 +59,13 @@
       "latest_rank": 1,
       "category": "health",
       "category_label": "Health",
-      "query": "Health Wealth",
-      "score": 33.5,
+      "query": "Latest in category",
+      "score": 33.0,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "health_wealth",
       "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
+      "backfill": true,
       "categories": [
         "health"
       ],
@@ -40,7 +73,7 @@
         "Health"
       ],
       "queries": [
-        "Health Wealth"
+        "Latest in category"
       ]
     },
     {
@@ -89,11 +122,11 @@
       "published": "20261127",
       "published_at": "2026-11-27T19:25:01+05:30",
       "published_ts": 1795787701,
-      "latest_rank": 1,
+      "latest_rank": 2,
       "category": "ideas",
       "category_label": "Ideas",
       "query": "Latest in category",
-      "score": 28.75,
+      "score": 27.95,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "ranveer_hindi_audio",
@@ -143,39 +176,6 @@
       ]
     },
     {
-      "id": "5208b7ba8e5f88c3",
-      "title": "Can India Lead the World’s Climate Revolution? | The Earthshot Prize",
-      "channel": "ET Morning Brief",
-      "url": "https://omny.fm/shows/the-morning-brief-1/can-india-lead-the-world-s-climate-revolution-the-earthshot-prize",
-      "audio_url": "https://traffic.omny.fm/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/ab994a2a-a788-4816-895c-b50b0137992e/audio.mp3?utm_source=Podcast&in_playlist=8ae54763-9925-40ca-8c3d-aef901167ffb",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://www.omnycontent.com/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/ab994a2a-a788-4816-895c-b50b0137992e/image.jpg?t=1795460518&size=Large",
-      "duration": 2750,
-      "duration_text": "45:50",
-      "published": "20261124",
-      "published_at": "2026-11-24T05:50:00+05:30",
-      "published_ts": 1795479600,
-      "latest_rank": 3,
-      "category": "markets",
-      "category_label": "Markets",
-      "query": "Latest in category",
-      "score": 31.55,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "morning_brief_et",
-      "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
-      "backfill": true,
-      "categories": [
-        "markets"
-      ],
-      "category_labels": [
-        "Markets"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
       "id": "9bf16857f88a4e6b",
       "title": "Abhinav Ghosh on the role of NGO workers in Education Policy and Delivery in India",
       "channel": "Ideas of India",
@@ -203,39 +203,6 @@
       ],
       "category_labels": [
         "Policy"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "266e7651d8738e8b",
-      "title": "If UPI Is Free, Who Pays for It? | PhonePe, Razorpay & NPCI | WTF is Payments?",
-      "channel": "Nikhil Kamath",
-      "url": "https://listen.hubhopper.com/episode/if-upi-is-free-who-pays-for-it-phonepe-razorpay-npci-wtf-is-payments/33064988",
-      "audio_url": "https://play.hubhopper.com/0d7d4f016bab800c19afa9f85d33f838.mp3?s=rss-feed&v=c2675bb41c73",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://files.hubhopper.com/podcast/464742/wtf-is-with-nikhil-kamath.jpeg?v=1749706130344399221",
-      "duration": 14405,
-      "duration_text": "4:00:05",
-      "published": "20261102",
-      "published_at": "2026-11-02T19:33:22+05:30",
-      "published_ts": 1793628202,
-      "latest_rank": 1,
-      "category": "interviews",
-      "category_label": "Interviews",
-      "query": "Latest in category",
-      "score": 30.25,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "wtf_nikhil_kamath",
-      "feed_url": "https://feeds.hubhopper.com/664690fdea0d7a6f61a052da119934d3.rss",
-      "backfill": true,
-      "categories": [
-        "interviews"
-      ],
-      "category_labels": [
-        "Interviews"
       ],
       "queries": [
         "Latest in category"
