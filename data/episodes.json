@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:34:24.001450+05:30",
+  "generated_at": "2026-12-07T06:50:57.314744+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-05T06:34:24.001450+05:30",
+  "cutoff_time": "2026-12-06T06:50:57.314744+05:30",
   "episodes": [
+    {
+      "id": "c3389a91e39aa661",
+      "title": "Why a Great Business Can Become Its Own Biggest Threat | Paisa Vaisa",
+      "channel": "Paisa Vaisa",
+      "url": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/why-a-great-business-can-become-its-own-biggest-threat-paisa-vaisa",
+      "audio_url": "https://traffic.omny.fm/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/fc5c1e53-77c5-4929-b856-b51101650f13/audio.mp3?utm_source=Podcast&in_playlist=e2ba1850-2b92-4a77-b08f-af4e0097d46c",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/fc5c1e53-77c5-4929-b856-b51101650f13/image.jpg?t=1795989114&size=Large",
+      "duration": 4540,
+      "duration_text": "1:15:40",
+      "published": "20261207",
+      "published_at": "2026-12-07T06:00:00+05:30",
+      "published_ts": 1796603400,
+      "latest_rank": 1,
+      "category": "finance",
+      "category_label": "Finance",
+      "query": "Paisa Vaisa",
+      "score": 33.25,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "paisa_vaisa",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/e2ba1850-2b92-4a77-b08f-af4e0097d46c/podcast.rss",
+      "categories": [
+        "finance"
+      ],
+      "category_labels": [
+        "Finance"
+      ],
+      "queries": [
+        "Paisa Vaisa"
+      ]
+    },
     {
       "id": "d9c3bffc0d4d72dc",
       "title": "The ILLUMINATI Does NOT Want You to See This Podcast",
@@ -171,39 +203,6 @@
       ],
       "category_labels": [
         "Health"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "a09cc199cf1a4889",
-      "title": "The Story You Believe Could Be Hiding a Business That Does Not Work | Paisa Vaisa",
-      "channel": "Paisa Vaisa",
-      "url": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/the-story-you-believe-could-be-hiding-a-business-that-does-not-work-paisa-vaisa",
-      "audio_url": "https://traffic.omny.fm/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/dc01ef4a-7e4b-4b64-b8a3-b50a013c3a5a/audio.mp3?utm_source=Podcast&in_playlist=e2ba1850-2b92-4a77-b08f-af4e0097d46c",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/dc01ef4a-7e4b-4b64-b8a3-b50a013c3a5a/image.jpg?t=1795375102&size=Large",
-      "duration": 4343,
-      "duration_text": "1:12:23",
-      "published": "20261130",
-      "published_at": "2026-11-30T06:00:00+05:30",
-      "published_ts": 1795998600,
-      "latest_rank": 1,
-      "category": "finance",
-      "category_label": "Finance",
-      "query": "Latest in category",
-      "score": 32.75,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "paisa_vaisa",
-      "feed_url": "https://www.omnycontent.com/d/playlist/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/e2ba1850-2b92-4a77-b08f-af4e0097d46c/podcast.rss",
-      "backfill": true,
-      "categories": [
-        "finance"
-      ],
-      "category_labels": [
-        "Finance"
       ],
       "queries": [
         "Latest in category"
