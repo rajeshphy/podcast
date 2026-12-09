@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:59:00.904471+05:30",
+  "generated_at": "2026-12-09T09:41:27.897543+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,7 +9,7 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-07T11:59:00.904471+05:30",
+  "cutoff_time": "2026-12-08T09:41:27.897543+05:30",
   "episodes": [
     {
       "id": "c3389a91e39aa661",
