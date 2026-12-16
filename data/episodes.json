@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:13:54.410844+05:30",
+  "generated_at": "2026-12-16T14:27:33.642305+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-14T20:13:54.410844+05:30",
+  "cutoff_time": "2026-12-15T14:27:33.642305+05:30",
   "episodes": [
+    {
+      "id": "f419da729c8f5479",
+      "title": "India's Lost Past - Govt Needs To Watch - Dwarka Drowning, Delhi & More | History Special | TRS",
+      "channel": "Ranveer Hindi",
+      "url": "https://podcasters.spotify.com/pod/show/the-ranveer-show-hindi/episodes/Indias-Lost-Past---Govt-Needs-To-Watch---Dwarka-Drowning--Delhi--More--History-Special--TRS-e3u9psi",
+      "audio_url": "https://anchor.fm/s/f5d53400/podcast/play/131442002/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439466345-44100-2-ada18d561d0a6.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41143904/41143904-1797338725733-f2f293753d0868.jpg",
+      "duration": 4659,
+      "duration_text": "1:17:39",
+      "published": "20261215",
+      "published_at": "2026-12-15T18:16:03+05:30",
+      "published_ts": 1797338763,
+      "latest_rank": 1,
+      "category": "ideas",
+      "category_label": "Ideas",
+      "query": "Ranveer Hindi",
+      "score": 30.85,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "ranveer_hindi_audio",
+      "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
+      "categories": [
+        "ideas"
+      ],
+      "category_labels": [
+        "Ideas"
+      ],
+      "queries": [
+        "Ranveer Hindi"
+      ]
+    },
     {
       "id": "45114875986675f2",
       "title": "Early Signs of Lung Cancer in Non-Smokers: Which Tests Actually Detect It? | Oncologists Explain | Doctor vs Internet",
@@ -72,39 +104,6 @@
       ],
       "category_labels": [
         "Finance"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "89bbcece7a7ccbd8",
-      "title": "Airline Business Ka ASLI SACH - Kingfisher , Ahmedabad Crash & MH370 Mystery | Abhinav T | TRS",
-      "channel": "Ranveer Hindi",
-      "url": "https://podcasters.spotify.com/pod/show/the-ranveer-show-hindi/episodes/Airline-Business-Ka-ASLI-SACH---Kingfisher---Ahmedabad-Crash--MH370-Mystery--Abhinav-T--TRS-e3u167h",
-      "audio_url": "https://anchor.fm/s/f5d53400/podcast/play/131159729/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439078507-44100-2-79b6d2734aebf.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41143904/41143904-1796993442933-89cfba2c8b5d2.jpg",
-      "duration": 6725,
-      "duration_text": "1:52:05",
-      "published": "20261211",
-      "published_at": "2026-12-11T18:21:10+05:30",
-      "published_ts": 1796993470,
-      "latest_rank": 1,
-      "category": "ideas",
-      "category_label": "Ideas",
-      "query": "Latest in category",
-      "score": 29.8,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "ranveer_hindi_audio",
-      "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
-      "backfill": true,
-      "categories": [
-        "ideas"
-      ],
-      "category_labels": [
-        "Ideas"
       ],
       "queries": [
         "Latest in category"
