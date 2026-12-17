@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:28:58.274859+05:30",
+  "generated_at": "2026-12-18T04:26:13.195556+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-16T06:28:58.274859+05:30",
+  "cutoff_time": "2026-12-17T04:26:13.195556+05:30",
   "episodes": [
+    {
+      "id": "6be935f79a21b16e",
+      "title": "Ayushi Choudhary on Corruption and Mining Regulation in India",
+      "channel": "Ideas of India",
+      "url": "https://ideasofindia.libsyn.com/ayushi-choudhary-on-corruption-and-mining-regulation-in-india",
+      "audio_url": "https://traffic.libsyn.com/secure/ideasofindia/IOI-146-AyushiChoudhary-Podcast.mp3?dest-id=2249435",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://static.libsyn.com/p/assets/f/3/4/e/f34e83ca3d6a0eb4e55e3c100dce7605/IOI-146-AyushiChoudhary-LibsynGraphic.png",
+      "duration": 2357,
+      "duration_text": "39:17",
+      "published": "20261217",
+      "published_at": "2026-12-17T17:30:00+05:30",
+      "published_ts": 1797508800,
+      "latest_rank": 1,
+      "category": "policy",
+      "category_label": "Policy",
+      "query": "Ideas of India",
+      "score": 31.0,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "ideas_of_india",
+      "feed_url": "https://rss.libsyn.com/shows/288629/destinations/2249435.xml",
+      "categories": [
+        "policy"
+      ],
+      "category_labels": [
+        "Policy"
+      ],
+      "queries": [
+        "Ideas of India"
+      ]
+    },
     {
       "id": "aafbe96e08c391aa",
       "title": "The Nature Podcast festive spectacular 2026",
@@ -27,12 +59,13 @@
       "latest_rank": 1,
       "category": "science",
       "category_label": "Science",
-      "query": "Nature",
-      "score": 32.05,
+      "query": "Latest in category",
+      "score": 31.55,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "nature_podcast",
       "feed_url": "https://feeds.acast.com/public/shows/0185cea5-9e3b-4b82-a887-26f91f92765f",
+      "backfill": true,
       "categories": [
         "science"
       ],
@@ -40,7 +73,7 @@
         "Science"
       ],
       "queries": [
-        "Nature"
+        "Latest in category"
       ]
     },
     {
@@ -170,39 +203,6 @@
       ],
       "category_labels": [
         "Markets"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "b33646656e0d9f6b",
-      "title": "Nachiket Joshi on Sacrifice and Renewal in Arun Kolatkar's poetry",
-      "channel": "Ideas of India",
-      "url": "https://ideasofindia.libsyn.com/nachiket-joshi-on",
-      "audio_url": "https://traffic.libsyn.com/secure/ideasofindia/IOI-149-NachiketJoshi-Podcast.mp3?dest-id=2249435",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://static.libsyn.com/p/assets/a/1/6/9/a1690fba73b7a7ad5f2e77a3093c12a1/IOI-149-NachiketJoshi-LibsynGraphic.png",
-      "duration": 3303,
-      "duration_text": "55:03",
-      "published": "20261203",
-      "published_at": "2026-12-03T17:30:00+05:30",
-      "published_ts": 1796299200,
-      "latest_rank": 1,
-      "category": "policy",
-      "category_label": "Policy",
-      "query": "Latest in category",
-      "score": 30.5,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "ideas_of_india",
-      "feed_url": "https://rss.libsyn.com/shows/288629/destinations/2249435.xml",
-      "backfill": true,
-      "categories": [
-        "policy"
-      ],
-      "category_labels": [
-        "Policy"
       ],
       "queries": [
         "Latest in category"
