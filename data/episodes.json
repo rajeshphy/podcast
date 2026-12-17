@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:27:33.642305+05:30",
+  "generated_at": "2026-12-17T06:28:58.274859+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-15T14:27:33.642305+05:30",
+  "cutoff_time": "2026-12-16T06:28:58.274859+05:30",
   "episodes": [
+    {
+      "id": "aafbe96e08c391aa",
+      "title": "The Nature Podcast festive spectacular 2026",
+      "channel": "Nature",
+      "url": "https://www.nature.com/d41586-026-04138-0",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/nature/e/6b22b2a1979b58e62c012f2a/media.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://assets.pippa.io/shows/61b9f3b71a8cbe675f3cedcb/1768403592746-2c5f9e78-ae15-499a-9d0a-ae6ca82bb9ca.jpeg",
+      "duration": 2241,
+      "duration_text": "37:21",
+      "published": "20261216",
+      "published_at": "2026-12-16T22:00:00+05:30",
+      "published_ts": 1797438600,
+      "latest_rank": 1,
+      "category": "science",
+      "category_label": "Science",
+      "query": "Nature",
+      "score": 32.05,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "nature_podcast",
+      "feed_url": "https://feeds.acast.com/public/shows/0185cea5-9e3b-4b82-a887-26f91f92765f",
+      "categories": [
+        "science"
+      ],
+      "category_labels": [
+        "Science"
+      ],
+      "queries": [
+        "Nature"
+      ]
+    },
     {
       "id": "f419da729c8f5479",
       "title": "India's Lost Past - Govt Needs To Watch - Dwarka Drowning, Delhi & More | History Special | TRS",
@@ -27,12 +59,13 @@
       "latest_rank": 1,
       "category": "ideas",
       "category_label": "Ideas",
-      "query": "Ranveer Hindi",
-      "score": 30.85,
+      "query": "Latest in category",
+      "score": 30.35,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "ranveer_hindi_audio",
       "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
+      "backfill": true,
       "categories": [
         "ideas"
       ],
@@ -40,7 +73,7 @@
         "Ideas"
       ],
       "queries": [
-        "Ranveer Hindi"
+        "Latest in category"
       ]
     },
     {
@@ -122,11 +155,11 @@
       "published": "20261210",
       "published_at": "2026-12-10T05:50:00+05:30",
       "published_ts": 1796862000,
-      "latest_rank": 3,
+      "latest_rank": 4,
       "category": "markets",
       "category_label": "Markets",
       "query": "Latest in category",
-      "score": 30.5,
+      "score": 29.7,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "morning_brief_et",
@@ -137,39 +170,6 @@
       ],
       "category_labels": [
         "Markets"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "0417a356f4e5ad24",
-      "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-      "channel": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-04029-4",
-      "audio_url": "https://sphinx.acast.com/p/acast/s/nature/e/6b197ee65d923ef52bd99fd9/media.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://assets.pippa.io/shows/61b9f3b71a8cbe675f3cedcb/1768403592746-2c5f9e78-ae15-499a-9d0a-ae6ca82bb9ca.jpeg",
-      "duration": 1432,
-      "duration_text": "23:52",
-      "published": "20261209",
-      "published_at": "2026-12-09T21:46:37+05:30",
-      "published_ts": 1796832997,
-      "latest_rank": 2,
-      "category": "science",
-      "category_label": "Science",
-      "query": "Latest in category",
-      "score": 30.75,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "nature_podcast",
-      "feed_url": "https://feeds.acast.com/public/shows/0185cea5-9e3b-4b82-a887-26f91f92765f",
-      "backfill": true,
-      "categories": [
-        "science"
-      ],
-      "category_labels": [
-        "Science"
       ],
       "queries": [
         "Latest in category"
