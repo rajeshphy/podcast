@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:26:13.195556+05:30",
+  "generated_at": "2026-12-19T04:27:09.625944+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-17T04:26:13.195556+05:30",
+  "cutoff_time": "2026-12-18T04:27:09.625944+05:30",
   "episodes": [
+    {
+      "id": "8842b1afd3e1500c",
+      "title": "Rakul & Ranveer - Wholesome Heart To Heart Episode | Ramayana, Pyaar & Healing | TRS",
+      "channel": "Ranveer Hindi",
+      "url": "https://podcasters.spotify.com/pod/show/the-ranveer-show-hindi/episodes/Rakul--Ranveer---Wholesome-Heart-To-Heart-Episode--Ramayana--Pyaar--Healing--TRS-e3uhdhs",
+      "audio_url": "https://anchor.fm/s/f5d53400/podcast/play/131691516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439810280-44100-2-85edc91a0e19d.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41143904/41143904-1797604939037-5d42ef88b4e73.jpg",
+      "duration": 6615,
+      "duration_text": "1:50:15",
+      "published": "20261218",
+      "published_at": "2026-12-18T20:12:38+05:30",
+      "published_ts": 1797604958,
+      "latest_rank": 1,
+      "category": "ideas",
+      "category_label": "Ideas",
+      "query": "Ranveer Hindi",
+      "score": 30.3,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "ranveer_hindi_audio",
+      "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
+      "categories": [
+        "ideas"
+      ],
+      "category_labels": [
+        "Ideas"
+      ],
+      "queries": [
+        "Ranveer Hindi"
+      ]
+    },
     {
       "id": "6be935f79a21b16e",
       "title": "Ayushi Choudhary on Corruption and Mining Regulation in India",
@@ -27,12 +59,13 @@
       "latest_rank": 1,
       "category": "policy",
       "category_label": "Policy",
-      "query": "Ideas of India",
-      "score": 31.0,
+      "query": "Latest in category",
+      "score": 30.5,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "ideas_of_india",
       "feed_url": "https://rss.libsyn.com/shows/288629/destinations/2249435.xml",
+      "backfill": true,
       "categories": [
         "policy"
       ],
@@ -40,7 +73,7 @@
         "Policy"
       ],
       "queries": [
-        "Ideas of India"
+        "Latest in category"
       ]
     },
     {
@@ -56,11 +89,11 @@
       "published": "20261216",
       "published_at": "2026-12-16T22:00:00+05:30",
       "published_ts": 1797438600,
-      "latest_rank": 1,
+      "latest_rank": 2,
       "category": "science",
       "category_label": "Science",
       "query": "Latest in category",
-      "score": 31.55,
+      "score": 30.75,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "nature_podcast",
@@ -71,39 +104,6 @@
       ],
       "category_labels": [
         "Science"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "f419da729c8f5479",
-      "title": "India's Lost Past - Govt Needs To Watch - Dwarka Drowning, Delhi & More | History Special | TRS",
-      "channel": "Ranveer Hindi",
-      "url": "https://podcasters.spotify.com/pod/show/the-ranveer-show-hindi/episodes/Indias-Lost-Past---Govt-Needs-To-Watch---Dwarka-Drowning--Delhi--More--History-Special--TRS-e3u9psi",
-      "audio_url": "https://anchor.fm/s/f5d53400/podcast/play/131442002/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439466345-44100-2-ada18d561d0a6.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41143904/41143904-1797338725733-f2f293753d0868.jpg",
-      "duration": 4659,
-      "duration_text": "1:17:39",
-      "published": "20261215",
-      "published_at": "2026-12-15T18:16:03+05:30",
-      "published_ts": 1797338763,
-      "latest_rank": 1,
-      "category": "ideas",
-      "category_label": "Ideas",
-      "query": "Latest in category",
-      "score": 30.35,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "ranveer_hindi_audio",
-      "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
-      "backfill": true,
-      "categories": [
-        "ideas"
-      ],
-      "category_labels": [
-        "Ideas"
       ],
       "queries": [
         "Latest in category"
@@ -188,11 +188,11 @@
       "published": "20261210",
       "published_at": "2026-12-10T05:50:00+05:30",
       "published_ts": 1796862000,
-      "latest_rank": 4,
+      "latest_rank": 5,
       "category": "markets",
       "category_label": "Markets",
       "query": "Latest in category",
-      "score": 29.7,
+      "score": 28.9,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "morning_brief_et",
