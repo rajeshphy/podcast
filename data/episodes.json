@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:07:40.103280+05:30",
+  "generated_at": "2026-12-22T07:11:14.938934+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,73 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-20T04:07:40.103280+05:30",
+  "cutoff_time": "2026-12-21T07:11:14.938934+05:30",
   "episodes": [
+    {
+      "id": "bd49f7a3b4129ff7",
+      "title": "Stress, Food, Alcohol: An Oncologist on Your Real Cancer Risk | Doctor vs Internet",
+      "channel": "Health Wealth",
+      "url": "https://www.spreaker.com/episode/stress-food-alcohol-an-oncologist-on-your-real-cancer-risk-doctor-vs-internet--77176353",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77176353/21_dec_26_dvi_21_dec_128.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e8256e6ad4fbe0bf02cefd7e6e423833.jpg",
+      "duration": 6234,
+      "duration_text": "1:43:54",
+      "published": "20261221",
+      "published_at": "2026-12-21T20:15:51+05:30",
+      "published_ts": 1797864351,
+      "latest_rank": 1,
+      "category": "health",
+      "category_label": "Health",
+      "query": "Health Wealth",
+      "score": 31.9,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "health_wealth",
+      "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
+      "categories": [
+        "health"
+      ],
+      "category_labels": [
+        "Health"
+      ],
+      "queries": [
+        "Health Wealth"
+      ]
+    },
+    {
+      "id": "bf29f7dbc0c63ae9",
+      "title": "How to Build Wealth with Mutual Funds: SIPs, Investing Mistakes and More",
+      "channel": "Paisa Vaisa",
+      "url": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/how-to-build-wealth-with-mutual-funds-sips-investing-mistakes-and-more",
+      "audio_url": "https://traffic.omny.fm/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/8794787a-579f-41c7-ac32-b51f0146277f/audio.mp3?utm_source=Podcast&in_playlist=e2ba1850-2b92-4a77-b08f-af4e0097d46c",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/8794787a-579f-41c7-ac32-b51f0146277f/image.jpg?t=1797191810&size=Large",
+      "duration": 3107,
+      "duration_text": "51:47",
+      "published": "20261221",
+      "published_at": "2026-12-21T06:00:00+05:30",
+      "published_ts": 1797813000,
+      "latest_rank": 1,
+      "category": "finance",
+      "category_label": "Finance",
+      "query": "Latest in category",
+      "score": 33.8,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "paisa_vaisa",
+      "feed_url": "https://www.omnycontent.com/d/playlist/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/e2ba1850-2b92-4a77-b08f-af4e0097d46c/podcast.rss",
+      "backfill": true,
+      "categories": [
+        "finance"
+      ],
+      "category_labels": [
+        "Finance"
+      ],
+      "queries": [
+        "Latest in category"
+      ]
+    },
     {
       "id": "8842b1afd3e1500c",
       "title": "Rakul & Ranveer - Wholesome Heart To Heart Episode | Ramayana, Pyaar & Healing | TRS",
@@ -105,72 +170,6 @@
       ],
       "category_labels": [
         "Science"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "45114875986675f2",
-      "title": "Early Signs of Lung Cancer in Non-Smokers: Which Tests Actually Detect It? | Oncologists Explain | Doctor vs Internet",
-      "channel": "Health Wealth",
-      "url": "https://www.spreaker.com/episode/early-signs-of-lung-cancer-in-non-smokers-which-tests-actually-detect-it-oncologists-explain-doctor-vs-internet--77049027",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77049027/14_dec_26_health_wealth_14_dec_128.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/bd0cf50c1433d5d69c16a1d5935c60bf.jpg",
-      "duration": 2663,
-      "duration_text": "44:23",
-      "published": "20261214",
-      "published_at": "2026-12-14T17:58:03+05:30",
-      "published_ts": 1797251283,
-      "latest_rank": 1,
-      "category": "health",
-      "category_label": "Health",
-      "query": "Latest in category",
-      "score": 33.0,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "health_wealth",
-      "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
-      "backfill": true,
-      "categories": [
-        "health"
-      ],
-      "category_labels": [
-        "Health"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "268db95d7a322f67",
-      "title": "What Warren Buffett Understood About Compounding With Kalpen Parekh | Paisa Vaisa",
-      "channel": "Paisa Vaisa",
-      "url": "https://omny.fm/shows/paisa-vaisa-with-anupam-gupta/what-warren-buffett-understood-about-compounding-with-kalpen-parekh-paisa-vaisa",
-      "audio_url": "https://traffic.omny.fm/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/3a6f5a3e-5a58-4b47-80bb-b518010b8826/audio.mp3?utm_source=Podcast&in_playlist=e2ba1850-2b92-4a77-b08f-af4e0097d46c",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://www.omnycontent.com/d/clips/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/3a6f5a3e-5a58-4b47-80bb-b518010b8826/image.jpg?t=1796624216&size=Large",
-      "duration": 3845,
-      "duration_text": "1:04:05",
-      "published": "20261214",
-      "published_at": "2026-12-14T06:00:00+05:30",
-      "published_ts": 1797208200,
-      "latest_rank": 1,
-      "category": "finance",
-      "category_label": "Finance",
-      "query": "Latest in category",
-      "score": 31.7,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "paisa_vaisa",
-      "feed_url": "https://www.omnycontent.com/d/playlist/e0dce4b3-2eb8-48cb-822c-af1d00e03e20/b3d9fccc-662e-4aa7-a14a-af4e0097d44b/e2ba1850-2b92-4a77-b08f-af4e0097d46c/podcast.rss",
-      "backfill": true,
-      "categories": [
-        "finance"
-      ],
-      "category_labels": [
-        "Finance"
       ],
       "queries": [
         "Latest in category"
@@ -866,6 +865,6 @@
       "weight": 1.15
     }
   ],
-  "error": null,
+  "error": "wtf_nikhil_kamath: ParseError: not well-formed (invalid token): line 1, column 0; people_by_wtf: ParseError: not well-formed (invalid token): line 1, column 0",
   "stale": false
 }
