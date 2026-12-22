@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:11:14.938934+05:30",
+  "generated_at": "2026-12-23T05:24:45.959091+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,7 +9,7 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-21T07:11:14.938934+05:30",
+  "cutoff_time": "2026-12-22T05:24:45.959091+05:30",
   "episodes": [
     {
       "id": "bd49f7a3b4129ff7",
@@ -27,12 +27,13 @@
       "latest_rank": 1,
       "category": "health",
       "category_label": "Health",
-      "query": "Health Wealth",
-      "score": 31.9,
+      "query": "Latest in category",
+      "score": 31.4,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "health_wealth",
       "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
+      "backfill": true,
       "categories": [
         "health"
       ],
@@ -40,7 +41,7 @@
         "Health"
       ],
       "queries": [
-        "Health Wealth"
+        "Latest in category"
       ]
     },
     {
@@ -865,6 +866,6 @@
       "weight": 1.15
     }
   ],
-  "error": "wtf_nikhil_kamath: ParseError: not well-formed (invalid token): line 1, column 0; people_by_wtf: ParseError: not well-formed (invalid token): line 1, column 0",
+  "error": null,
   "stale": false
 }
