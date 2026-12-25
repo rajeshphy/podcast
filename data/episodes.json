@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:08:55.424042+05:30",
+  "generated_at": "2026-12-26T04:59:12.989068+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-24T05:08:55.424042+05:30",
+  "cutoff_time": "2026-12-25T04:59:12.989068+05:30",
   "episodes": [
+    {
+      "id": "32ca91aaab41c6ad",
+      "title": "The End of Cheap 10-Minute Deliveries?",
+      "channel": "ET Morning Brief",
+      "url": "https://omny.fm/shows/the-morning-brief-1/the-end-of-cheap-10-minute-deliveries",
+      "audio_url": "https://traffic.omny.fm/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/audio.mp3?utm_source=Podcast&in_playlist=8ae54763-9925-40ca-8c3d-aef901167ffb",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://www.omnycontent.com/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/image.jpg?t=1798119047&size=Large",
+      "duration": 1935,
+      "duration_text": "32:15",
+      "published": "20261225",
+      "published_at": "2026-12-25T05:50:00+05:30",
+      "published_ts": 1798158000,
+      "latest_rank": 1,
+      "category": "markets",
+      "category_label": "Markets",
+      "query": "ET Morning Brief",
+      "score": 32.6,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "morning_brief_et",
+      "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
+      "categories": [
+        "markets"
+      ],
+      "category_labels": [
+        "Markets"
+      ],
+      "queries": [
+        "ET Morning Brief"
+      ]
+    },
     {
       "id": "db2c7d637ebc5ac6",
       "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
@@ -24,11 +56,11 @@
       "published": "20261223",
       "published_at": "2026-12-23T21:30:00+05:30",
       "published_ts": 1798041600,
-      "latest_rank": 1,
+      "latest_rank": 2,
       "category": "science",
       "category_label": "Science",
       "query": "Latest in category",
-      "score": 31.55,
+      "score": 30.75,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "nature_podcast",
@@ -171,39 +203,6 @@
       ],
       "category_labels": [
         "Policy"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "9641c312ebbfc27b",
-      "title": "The Quantum Threat: Is India's Digital Infrastructure Ready?",
-      "channel": "ET Morning Brief",
-      "url": "https://omny.fm/shows/the-morning-brief-1/the-quantum-threat-is-indias-digital-infrastructure-ready",
-      "audio_url": "https://traffic.omny.fm/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/76e7bc16-d5da-479d-9bcd-b51b0135b676/audio.mp3?utm_source=Podcast&in_playlist=8ae54763-9925-40ca-8c3d-aef901167ffb",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://www.omnycontent.com/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/76e7bc16-d5da-479d-9bcd-b51b0135b676/image.jpg?t=1796842572&size=Large",
-      "duration": 2023,
-      "duration_text": "33:43",
-      "published": "20261210",
-      "published_at": "2026-12-10T05:50:00+05:30",
-      "published_ts": 1796862000,
-      "latest_rank": 5,
-      "category": "markets",
-      "category_label": "Markets",
-      "query": "Latest in category",
-      "score": 28.9,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "morning_brief_et",
-      "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
-      "backfill": true,
-      "categories": [
-        "markets"
-      ],
-      "category_labels": [
-        "Markets"
       ],
       "queries": [
         "Latest in category"
