@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:59:12.989068+05:30",
+  "generated_at": "2026-12-27T04:24:54.042495+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-25T04:59:12.989068+05:30",
+  "cutoff_time": "2026-12-26T04:24:54.042495+05:30",
   "episodes": [
+    {
+      "id": "599666f05a90bec4",
+      "title": "Watch This Before 2026 Ends - Sharan X Ranveer | TRS",
+      "channel": "Ranveer Hindi",
+      "url": "https://podcasters.spotify.com/pod/show/the-ranveer-show-hindi/episodes/Watch-This-Before-2026-Ends---Sharan-X-Ranveer--TRS-e3v2nb6",
+      "audio_url": "https://anchor.fm/s/f5d53400/podcast/play/132258598/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F440579106-44100-2-cbe9e683ab61e.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41143904/41143904-1798288023384-16eddf0549e12.jpg",
+      "duration": 8881,
+      "duration_text": "2:28:01",
+      "published": "20261226",
+      "published_at": "2026-12-26T17:44:42+05:30",
+      "published_ts": 1798287282,
+      "latest_rank": 1,
+      "category": "ideas",
+      "category_label": "Ideas",
+      "query": "Ranveer Hindi",
+      "score": 29.25,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "ranveer_hindi_audio",
+      "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
+      "categories": [
+        "ideas"
+      ],
+      "category_labels": [
+        "Ideas"
+      ],
+      "queries": [
+        "Ranveer Hindi"
+      ]
+    },
     {
       "id": "32ca91aaab41c6ad",
       "title": "The End of Cheap 10-Minute Deliveries?",
@@ -27,12 +59,13 @@
       "latest_rank": 1,
       "category": "markets",
       "category_label": "Markets",
-      "query": "ET Morning Brief",
-      "score": 32.6,
+      "query": "Latest in category",
+      "score": 32.1,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "morning_brief_et",
       "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
+      "backfill": true,
       "categories": [
         "markets"
       ],
@@ -40,7 +73,7 @@
         "Markets"
       ],
       "queries": [
-        "ET Morning Brief"
+        "Latest in category"
       ]
     },
     {
@@ -137,39 +170,6 @@
       ],
       "category_labels": [
         "Finance"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "8842b1afd3e1500c",
-      "title": "Rakul & Ranveer - Wholesome Heart To Heart Episode | Ramayana, Pyaar & Healing | TRS",
-      "channel": "Ranveer Hindi",
-      "url": "https://podcasters.spotify.com/pod/show/the-ranveer-show-hindi/episodes/Rakul--Ranveer---Wholesome-Heart-To-Heart-Episode--Ramayana--Pyaar--Healing--TRS-e3uhdhs",
-      "audio_url": "https://anchor.fm/s/f5d53400/podcast/play/131691516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439810280-44100-2-85edc91a0e19d.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/41143904/41143904-1797604939037-5d42ef88b4e73.jpg",
-      "duration": 6615,
-      "duration_text": "1:50:15",
-      "published": "20261218",
-      "published_at": "2026-12-18T20:12:38+05:30",
-      "published_ts": 1797604958,
-      "latest_rank": 1,
-      "category": "ideas",
-      "category_label": "Ideas",
-      "query": "Latest in category",
-      "score": 29.8,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "ranveer_hindi_audio",
-      "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
-      "backfill": true,
-      "categories": [
-        "ideas"
-      ],
-      "category_labels": [
-        "Ideas"
       ],
       "queries": [
         "Latest in category"
