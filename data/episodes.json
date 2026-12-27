@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:24:54.042495+05:30",
+  "generated_at": "2026-12-28T04:34:27.095695+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-26T04:24:54.042495+05:30",
+  "cutoff_time": "2026-12-27T04:34:27.095695+05:30",
   "episodes": [
+    {
+      "id": "794743c749dabd63",
+      "title": "2026 was AI's turning point. These are the stories that got us here",
+      "channel": "Daybreak",
+      "url": "https://share.transistor.fm/s/06451982",
+      "audio_url": "https://media.transistor.fm/06451982/93a6d339.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://img.transistorcdn.com/tPFgbFZELQI8eiOPBoaj7KMJTumXET8QEXpS0I407Iw/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wM2M2/YzU0YmM3OGViMjcw/MWFmYmJmZjk3Yzdh/MTFlZC5wbmc.jpg",
+      "duration": 1728,
+      "duration_text": "28:48",
+      "published": "20261228",
+      "published_at": "2026-12-28T02:00:00+05:30",
+      "published_ts": 1798403400,
+      "latest_rank": 1,
+      "category": "markets",
+      "category_label": "Markets",
+      "query": "Daybreak",
+      "score": 31.4,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "daybreak_ken",
+      "feed_url": "https://feeds.transistor.fm/daybreak-3e66db67-ddb3-4cd3-9ba9-460bd586dcbb",
+      "categories": [
+        "markets"
+      ],
+      "category_labels": [
+        "Markets"
+      ],
+      "queries": [
+        "Daybreak"
+      ]
+    },
     {
       "id": "599666f05a90bec4",
       "title": "Watch This Before 2026 Ends - Sharan X Ranveer | TRS",
@@ -27,50 +59,18 @@
       "latest_rank": 1,
       "category": "ideas",
       "category_label": "Ideas",
-      "query": "Ranveer Hindi",
-      "score": 29.25,
+      "query": "Latest in category",
+      "score": 28.75,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "ranveer_hindi_audio",
       "feed_url": "https://anchor.fm/s/f5d53400/podcast/rss",
+      "backfill": true,
       "categories": [
         "ideas"
       ],
       "category_labels": [
         "Ideas"
-      ],
-      "queries": [
-        "Ranveer Hindi"
-      ]
-    },
-    {
-      "id": "32ca91aaab41c6ad",
-      "title": "The End of Cheap 10-Minute Deliveries?",
-      "channel": "ET Morning Brief",
-      "url": "https://omny.fm/shows/the-morning-brief-1/the-end-of-cheap-10-minute-deliveries",
-      "audio_url": "https://traffic.omny.fm/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/audio.mp3?utm_source=Podcast&in_playlist=8ae54763-9925-40ca-8c3d-aef901167ffb",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://www.omnycontent.com/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/image.jpg?t=1798119047&size=Large",
-      "duration": 1935,
-      "duration_text": "32:15",
-      "published": "20261225",
-      "published_at": "2026-12-25T05:50:00+05:30",
-      "published_ts": 1798158000,
-      "latest_rank": 1,
-      "category": "markets",
-      "category_label": "Markets",
-      "query": "Latest in category",
-      "score": 32.1,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "morning_brief_et",
-      "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
-      "backfill": true,
-      "categories": [
-        "markets"
-      ],
-      "category_labels": [
-        "Markets"
       ],
       "queries": [
         "Latest in category"
