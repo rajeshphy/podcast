@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:02:10.437564+05:30",
+  "generated_at": "2026-12-30T06:23:39.404203+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,38 +9,38 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-28T08:02:10.437564+05:30",
+  "cutoff_time": "2026-12-29T06:23:39.404203+05:30",
   "episodes": [
     {
-      "id": "d5121178d7d5d24a",
-      "title": "The Daybreak cheat sheet to survive New Year small talk",
-      "channel": "Daybreak",
-      "url": "https://share.transistor.fm/s/79db052f",
-      "audio_url": "https://media.transistor.fm/79db052f/99cd2bde.mp3",
+      "id": "91e9d61cc0d0ff99",
+      "title": "Can Stress Damage Your Heart? A Heart Surgeon Explains How to Stay Healthy | Doctor vs Internet",
+      "channel": "Health Wealth",
+      "url": "https://www.spreaker.com/episode/can-stress-damage-your-heart-a-heart-surgeon-explains-how-to-stay-healthy-doctor-vs-internet--77296134",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77296134/29_dec_26_dvi_29_dec_128.mp3",
       "audio_type": "audio/mpeg",
-      "thumbnail": "https://img.transistorcdn.com/PTHazr2E-M1gmKY9lGEaagvMlYJ8XtcCyBxX4tO9JY8/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9iM2Vk/YThlM2QxNDQxYWJk/ODAyNGNhYjU5ZjFj/MmI3OC5wbmc.jpg",
-      "duration": 1748,
-      "duration_text": "29:08",
+      "thumbnail": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/367f50b1262e0214f844b05363331790.jpg",
+      "duration": 3097,
+      "duration_text": "51:37",
       "published": "20261229",
-      "published_at": "2026-12-29T03:13:09+05:30",
-      "published_ts": 1798494189,
+      "published_at": "2026-12-29T18:40:27+05:30",
+      "published_ts": 1798549827,
       "latest_rank": 1,
-      "category": "markets",
-      "category_label": "Markets",
-      "query": "Daybreak",
-      "score": 31.4,
+      "category": "health",
+      "category_label": "Health",
+      "query": "Health Wealth",
+      "score": 33.5,
       "method": "podcast_rss",
       "background_audio": true,
-      "feed_id": "daybreak_ken",
-      "feed_url": "https://feeds.transistor.fm/daybreak-3e66db67-ddb3-4cd3-9ba9-460bd586dcbb",
+      "feed_id": "health_wealth",
+      "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
       "categories": [
-        "markets"
+        "health"
       ],
       "category_labels": [
-        "Markets"
+        "Health"
       ],
       "queries": [
-        "Daybreak"
+        "Health Wealth"
       ]
     },
     {
@@ -110,6 +110,39 @@
       ]
     },
     {
+      "id": "32ca91aaab41c6ad",
+      "title": "The End of Cheap 10-Minute Deliveries?",
+      "channel": "ET Morning Brief",
+      "url": "https://omny.fm/shows/the-morning-brief-1/the-end-of-cheap-10-minute-deliveries",
+      "audio_url": "https://traffic.omny.fm/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/audio.mp3?utm_source=Podcast&in_playlist=8ae54763-9925-40ca-8c3d-aef901167ffb",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://www.omnycontent.com/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/image.jpg?t=1798119047&size=Large",
+      "duration": 1935,
+      "duration_text": "32:15",
+      "published": "20261225",
+      "published_at": "2026-12-25T05:50:00+05:30",
+      "published_ts": 1798158000,
+      "latest_rank": 2,
+      "category": "markets",
+      "category_label": "Markets",
+      "query": "Latest in category",
+      "score": 31.3,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "morning_brief_et",
+      "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
+      "backfill": true,
+      "categories": [
+        "markets"
+      ],
+      "category_labels": [
+        "Markets"
+      ],
+      "queries": [
+        "Latest in category"
+      ]
+    },
+    {
       "id": "db2c7d637ebc5ac6",
       "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
       "channel": "Nature",
@@ -137,39 +170,6 @@
       ],
       "category_labels": [
         "Science"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "bd49f7a3b4129ff7",
-      "title": "Stress, Food, Alcohol: An Oncologist on Your Real Cancer Risk | Doctor vs Internet",
-      "channel": "Health Wealth",
-      "url": "https://www.spreaker.com/episode/stress-food-alcohol-an-oncologist-on-your-real-cancer-risk-doctor-vs-internet--77176353",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/77176353/21_dec_26_dvi_21_dec_128.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/e8256e6ad4fbe0bf02cefd7e6e423833.jpg",
-      "duration": 6234,
-      "duration_text": "1:43:54",
-      "published": "20261221",
-      "published_at": "2026-12-21T20:15:51+05:30",
-      "published_ts": 1797864351,
-      "latest_rank": 1,
-      "category": "health",
-      "category_label": "Health",
-      "query": "Latest in category",
-      "score": 31.4,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "health_wealth",
-      "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
-      "backfill": true,
-      "categories": [
-        "health"
-      ],
-      "category_labels": [
-        "Health"
       ],
       "queries": [
         "Latest in category"
