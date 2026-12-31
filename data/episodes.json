@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:23:39.404203+05:30",
+  "generated_at": "2026-12-31T06:02:43.853352+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,104 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-29T06:23:39.404203+05:30",
+  "cutoff_time": "2026-12-30T06:02:43.853352+05:30",
   "episodes": [
+    {
+      "id": "a06345bf22442e70",
+      "title": "What is ‘now’? The science of a moment",
+      "channel": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04176-8",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/nature/e/6b2958014475138c7996a80e/media.mp3",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://assets.pippa.io/shows/61b9f3b71a8cbe675f3cedcb/1797871572319-00043b4c-4b3d-48f6-82ad-16f0ec961341.jpeg",
+      "duration": 1943,
+      "duration_text": "32:23",
+      "published": "20261230",
+      "published_at": "2026-12-30T21:30:00+05:30",
+      "published_ts": 1798646400,
+      "latest_rank": 1,
+      "category": "science",
+      "category_label": "Science",
+      "query": "Nature",
+      "score": 33.1,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "nature_podcast",
+      "feed_url": "https://feeds.acast.com/public/shows/0185cea5-9e3b-4b82-a887-26f91f92765f",
+      "categories": [
+        "science"
+      ],
+      "category_labels": [
+        "Science"
+      ],
+      "queries": [
+        "Nature"
+      ]
+    },
+    {
+      "id": "b54731913c772aca",
+      "title": "Who Are You Without the Company You Built? | WTF is the Other Side of Entrepreneurship?",
+      "channel": "Nikhil Kamath",
+      "url": "https://listen.hubhopper.com/episode/who-are-you-without-the-company-you-built-wtf-is-the-other-side-of-entrepreneurship/33079196",
+      "audio_url": "https://play.hubhopper.com/ee6438d2a0d24cc49c87c8c911199727.mp3?s=rss-feed&v=7707d9a10ac5",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://files.hubhopper.com/podcast/464742/wtf-is-with-nikhil-kamath.jpeg?v=1749706130344399221",
+      "duration": 9069,
+      "duration_text": "2:31:09",
+      "published": "20261230",
+      "published_at": "2026-12-30T19:01:02+05:30",
+      "published_ts": 1798637462,
+      "latest_rank": 1,
+      "category": "interviews",
+      "category_label": "Interviews",
+      "query": "Nikhil Kamath",
+      "score": 32.75,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "wtf_nikhil_kamath",
+      "feed_url": "https://feeds.hubhopper.com/664690fdea0d7a6f61a052da119934d3.rss",
+      "categories": [
+        "interviews"
+      ],
+      "category_labels": [
+        "Interviews"
+      ],
+      "queries": [
+        "Nikhil Kamath"
+      ]
+    },
+    {
+      "id": "60ebf21ff97644a8",
+      "title": "2026 in Review",
+      "channel": "Ideas of India",
+      "url": "https://ideasofindia.libsyn.com/2026-in-review",
+      "audio_url": "https://traffic.libsyn.com/secure/ideasofindia/IOI-151-endofyear-Podcast.mp3?dest-id=2249435",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://static.libsyn.com/p/assets/1/6/5/0/16505482feb83529d959afa2a1bf1c87/IoI-podcastart-v3-20230628-o8s8hl5krd.png",
+      "duration": 4318,
+      "duration_text": "1:11:58",
+      "published": "20261230",
+      "published_at": "2026-12-30T17:30:00+05:30",
+      "published_ts": 1798632000,
+      "latest_rank": 1,
+      "category": "policy",
+      "category_label": "Policy",
+      "query": "Ideas of India",
+      "score": 31.0,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "ideas_of_india",
+      "feed_url": "https://rss.libsyn.com/shows/288629/destinations/2249435.xml",
+      "categories": [
+        "policy"
+      ],
+      "category_labels": [
+        "Policy"
+      ],
+      "queries": [
+        "Ideas of India"
+      ]
+    },
     {
       "id": "91e9d61cc0d0ff99",
       "title": "Can Stress Damage Your Heart? A Heart Surgeon Explains How to Stay Healthy | Doctor vs Internet",
@@ -27,12 +123,13 @@
       "latest_rank": 1,
       "category": "health",
       "category_label": "Health",
-      "query": "Health Wealth",
-      "score": 33.5,
+      "query": "Latest in category",
+      "score": 33.0,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "health_wealth",
       "feed_url": "https://www.spreaker.com/show/5918323/episodes/feed",
+      "backfill": true,
       "categories": [
         "health"
       ],
@@ -40,7 +137,7 @@
         "Health"
       ],
       "queries": [
-        "Health Wealth"
+        "Latest in category"
       ]
     },
     {
@@ -89,11 +186,11 @@
       "published": "20261226",
       "published_at": "2026-12-26T17:44:42+05:30",
       "published_ts": 1798287282,
-      "latest_rank": 2,
+      "latest_rank": 3,
       "category": "ideas",
       "category_label": "Ideas",
       "query": "Latest in category",
-      "score": 27.95,
+      "score": 27.15,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "ranveer_hindi_audio",
@@ -137,72 +234,6 @@
       ],
       "category_labels": [
         "Markets"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "db2c7d637ebc5ac6",
-      "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
-      "channel": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03924-0",
-      "audio_url": "https://sphinx.acast.com/p/acast/s/nature/e/6b2940e6900571d9e16727e2/media.mp3",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://assets.pippa.io/shows/61b9f3b71a8cbe675f3cedcb/1768403592746-2c5f9e78-ae15-499a-9d0a-ae6ca82bb9ca.jpeg",
-      "duration": 3477,
-      "duration_text": "57:57",
-      "published": "20261223",
-      "published_at": "2026-12-23T21:30:00+05:30",
-      "published_ts": 1798041600,
-      "latest_rank": 2,
-      "category": "science",
-      "category_label": "Science",
-      "query": "Latest in category",
-      "score": 30.75,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "nature_podcast",
-      "feed_url": "https://feeds.acast.com/public/shows/0185cea5-9e3b-4b82-a887-26f91f92765f",
-      "backfill": true,
-      "categories": [
-        "science"
-      ],
-      "category_labels": [
-        "Science"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "6be935f79a21b16e",
-      "title": "Ayushi Choudhary on Corruption and Mining Regulation in India",
-      "channel": "Ideas of India",
-      "url": "https://ideasofindia.libsyn.com/ayushi-choudhary-on-corruption-and-mining-regulation-in-india",
-      "audio_url": "https://traffic.libsyn.com/secure/ideasofindia/IOI-146-AyushiChoudhary-Podcast.mp3?dest-id=2249435",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://static.libsyn.com/p/assets/f/3/4/e/f34e83ca3d6a0eb4e55e3c100dce7605/IOI-146-AyushiChoudhary-LibsynGraphic.png",
-      "duration": 2357,
-      "duration_text": "39:17",
-      "published": "20261217",
-      "published_at": "2026-12-17T17:30:00+05:30",
-      "published_ts": 1797508800,
-      "latest_rank": 1,
-      "category": "policy",
-      "category_label": "Policy",
-      "query": "Latest in category",
-      "score": 30.5,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "ideas_of_india",
-      "feed_url": "https://rss.libsyn.com/shows/288629/destinations/2249435.xml",
-      "backfill": true,
-      "categories": [
-        "policy"
-      ],
-      "category_labels": [
-        "Policy"
       ],
       "queries": [
         "Latest in category"
