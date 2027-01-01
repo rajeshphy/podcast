@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:02:43.853352+05:30",
+  "generated_at": "2027-01-01T06:20:57.882425+05:30",
   "mode": "latest",
   "search_sort": "date",
   "recent_hours": 24,
@@ -9,8 +9,40 @@
   "min_duration_seconds": 1200,
   "evergreen_items_per_category": 0,
   "youtube_search_enabled": false,
-  "cutoff_time": "2026-12-30T06:02:43.853352+05:30",
+  "cutoff_time": "2026-12-31T06:20:57.882425+05:30",
   "episodes": [
+    {
+      "id": "d98155ee1ca3151b",
+      "title": "Rogue AI Agents: How Safe Are You in 2027?",
+      "channel": "ET Morning Brief",
+      "url": "https://omny.fm/shows/the-morning-brief-1/rogue-ai-agents-how-safe-are-you-in-2027",
+      "audio_url": "https://traffic.omny.fm/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/2f1de26a-2246-4d12-ad54-b53100d5a21e/audio.mp3?utm_source=Podcast&in_playlist=8ae54763-9925-40ca-8c3d-aef901167ffb",
+      "audio_type": "audio/mpeg",
+      "thumbnail": "https://www.omnycontent.com/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/2f1de26a-2246-4d12-ad54-b53100d5a21e/image.jpg?t=1798722025&size=Large",
+      "duration": 1722,
+      "duration_text": "28:42",
+      "published": "20270101",
+      "published_at": "2027-01-01T06:00:00+05:30",
+      "published_ts": 1798763400,
+      "latest_rank": 1,
+      "category": "markets",
+      "category_label": "Markets",
+      "query": "ET Morning Brief",
+      "score": 32.6,
+      "method": "podcast_rss",
+      "background_audio": true,
+      "feed_id": "morning_brief_et",
+      "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
+      "categories": [
+        "markets"
+      ],
+      "category_labels": [
+        "Markets"
+      ],
+      "queries": [
+        "ET Morning Brief"
+      ]
+    },
     {
       "id": "a06345bf22442e70",
       "title": "What is ‘now’? The science of a moment",
@@ -27,12 +59,13 @@
       "latest_rank": 1,
       "category": "science",
       "category_label": "Science",
-      "query": "Nature",
-      "score": 33.1,
+      "query": "Latest in category",
+      "score": 32.6,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "nature_podcast",
       "feed_url": "https://feeds.acast.com/public/shows/0185cea5-9e3b-4b82-a887-26f91f92765f",
+      "backfill": true,
       "categories": [
         "science"
       ],
@@ -40,7 +73,7 @@
         "Science"
       ],
       "queries": [
-        "Nature"
+        "Latest in category"
       ]
     },
     {
@@ -59,12 +92,13 @@
       "latest_rank": 1,
       "category": "interviews",
       "category_label": "Interviews",
-      "query": "Nikhil Kamath",
-      "score": 32.75,
+      "query": "Latest in category",
+      "score": 32.25,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "wtf_nikhil_kamath",
       "feed_url": "https://feeds.hubhopper.com/664690fdea0d7a6f61a052da119934d3.rss",
+      "backfill": true,
       "categories": [
         "interviews"
       ],
@@ -72,7 +106,7 @@
         "Interviews"
       ],
       "queries": [
-        "Nikhil Kamath"
+        "Latest in category"
       ]
     },
     {
@@ -91,12 +125,13 @@
       "latest_rank": 1,
       "category": "policy",
       "category_label": "Policy",
-      "query": "Ideas of India",
-      "score": 31.0,
+      "query": "Latest in category",
+      "score": 30.5,
       "method": "podcast_rss",
       "background_audio": true,
       "feed_id": "ideas_of_india",
       "feed_url": "https://rss.libsyn.com/shows/288629/destinations/2249435.xml",
+      "backfill": true,
       "categories": [
         "policy"
       ],
@@ -104,7 +139,7 @@
         "Policy"
       ],
       "queries": [
-        "Ideas of India"
+        "Latest in category"
       ]
     },
     {
@@ -201,39 +236,6 @@
       ],
       "category_labels": [
         "Ideas"
-      ],
-      "queries": [
-        "Latest in category"
-      ]
-    },
-    {
-      "id": "32ca91aaab41c6ad",
-      "title": "The End of Cheap 10-Minute Deliveries?",
-      "channel": "ET Morning Brief",
-      "url": "https://omny.fm/shows/the-morning-brief-1/the-end-of-cheap-10-minute-deliveries",
-      "audio_url": "https://traffic.omny.fm/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/audio.mp3?utm_source=Podcast&in_playlist=8ae54763-9925-40ca-8c3d-aef901167ffb",
-      "audio_type": "audio/mpeg",
-      "thumbnail": "https://www.omnycontent.com/d/clips/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/236fee44-7fab-4788-a539-b52a00dc664d/image.jpg?t=1798119047&size=Large",
-      "duration": 1935,
-      "duration_text": "32:15",
-      "published": "20261225",
-      "published_at": "2026-12-25T05:50:00+05:30",
-      "published_ts": 1798158000,
-      "latest_rank": 2,
-      "category": "markets",
-      "category_label": "Markets",
-      "query": "Latest in category",
-      "score": 31.3,
-      "method": "podcast_rss",
-      "background_audio": true,
-      "feed_id": "morning_brief_et",
-      "feed_url": "https://www.omnycontent.com/d/playlist/60b2e926-e5f8-4b90-a465-aef901163001/95fd7c59-790d-496e-bbde-aef901167fe4/8ae54763-9925-40ca-8c3d-aef901167ffb/podcast.rss",
-      "backfill": true,
-      "categories": [
-        "markets"
-      ],
-      "category_labels": [
-        "Markets"
       ],
       "queries": [
         "Latest in category"
